@@ -1,0 +1,150 @@
+body {
+    background-color: #FAF4D3;
+    font-family: Arial, Verdana, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* цвет заголовков 1*/
+h1 {
+    color: #D84315; 
+    text-align: center;
+}
+
+/* цвет заголовков 2 */
+h2 {
+    color: #D84315;
+}
+
+h3 {
+    color: #D84315;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* меню сайта */
+.menu {
+    background-color: #F5C518;
+    padding: 10px;
+    border: 2px solid #1F1F1F;
+}
+
+.menu a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* логотип слева сверху */
+.logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border: 1px solid #1F1F1F;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    display: block;
+}
+
+.logo:hover img {
+    border: 1px solid #004643;
+}
+
+/* стиль старницы */
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 10px 10px 10px;
+}
+
+/* картинка с текстом */
+.img-left-text {
+    float: left;
+    margin: 0 15px 5px 0;
+    border: 2px solid #FFCA28;
+}
+
+/* таблица */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #1F1F1F;
+    padding: 5px;
+}
+
+th {
+    background-color: #E94560;
+}
+
+/* ссылки на доки */
+.doc-link {
+    display: block;
+    margin: 5px 0;
+}
+
+/* анимация 1 */
+.animation-block {
+    background-color: #ff4de1;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 100px;
+    font-size: 40px;
+    color: #ffffff;
+    animation: salt-move 2s infinite;
+    -webkit-animation: salt-move 2s infinite;
+}
+
+@keyframes salt-move {
+    0%   {transform: rotate(0deg) scale(1); background-color: #FFCA28;}
+    50%  {transform: rotate(180deg) scale(1.3); background-color: #a17e37;}
+    100% {transform: rotate(360deg) scale(1); background-color: #FFCA28;}
+}
+
+@-webkit-keyframes salt-move {
+    0%   {-webkit-transform: rotate(0deg) scale(1); background-color: #FFCA28;}
+    50%  {-webkit-transform: rotate(180deg) scale(1.3); background-color: #FFFFFF;}
+    100% {-webkit-transform: rotate(360deg) scale(1.3); background-color: #FFCA28;}
+}
+
+/* анимация 2 */
+.blink-title {
+    animation: blink 1.5s infinite;
+    -webkit-animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0%, 100% {opacity: 1;}
+    50% {opacity: 0.3;}
+}
+
+@-webkit-keyframes blink {
+    0%, 100% {opacity: 1;}
+    50% {opacity: 0.3;}
+}
+
+/* контакти */
+.footer {
+    text-align: center;
+    color: #b39a60;
+    font-size: 15px;
+    margin-top: 30px;
+    border-top: 1px solid #FFCA28;
+    padding-top: 10px;
+}
